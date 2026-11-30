@@ -11864,11 +11864,11 @@
       "code": "",
       "price": 200000,
       "codes": [],
-      "stock": 17,
+      "stock": 8,
       "sizes": [
         {
           "size": "34",
-          "stock": 10,
+          "stock": 1,
           "code": "7900493169501"
         },
         {
@@ -11904,7 +11904,7 @@
       "iva": 10,
       "image": "",
       "created_at": 1796061443,
-      "updated_at": 1796061443
+      "updated_at": 1796061462
     }
   ]
 }
