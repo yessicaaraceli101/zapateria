@@ -11905,6 +11905,58 @@
       "image": "",
       "created_at": 1796061443,
       "updated_at": 1796061462
+    },
+    {
+      "id": "bd63a3ebc025",
+      "name": "ZANDALIA TACO FINO",
+      "category": "SANDALIAS",
+      "gender": "Dama",
+      "brand": "Vizzano",
+      "sku": "",
+      "code": "",
+      "price": 200000,
+      "codes": [],
+      "stock": 7,
+      "sizes": [
+        {
+          "size": "34",
+          "stock": 0,
+          "code": "7900493169402"
+        },
+        {
+          "size": "35",
+          "stock": 1,
+          "code": "7900493169419"
+        },
+        {
+          "size": "36",
+          "stock": 2,
+          "code": "7900493169426"
+        },
+        {
+          "size": "37",
+          "stock": 2,
+          "code": "7900493169440"
+        },
+        {
+          "size": "38",
+          "stock": 1,
+          "code": "7900493169464"
+        },
+        {
+          "size": "39",
+          "stock": 1,
+          "code": "7900493169471"
+        }
+      ],
+      "colors": "BLANCO",
+      "description": "PELICA/TIRA FLORENCA-BLANCO CRISTAL NIQUEL",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796062325,
+      "updated_at": 1796062325
     }
   ]
 }
