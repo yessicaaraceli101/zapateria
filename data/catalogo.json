@@ -11801,6 +11801,58 @@
       "image": "",
       "created_at": 1794934647,
       "updated_at": 1795024362
+    },
+    {
+      "id": "87b204c9724a",
+      "name": "SANDALIA ALTO PUNTA FINO",
+      "category": "SANDALIAS",
+      "gender": "Dama",
+      "brand": "Vizzano",
+      "sku": "",
+      "code": "",
+      "price": 200000,
+      "codes": [],
+      "stock": 8,
+      "sizes": [
+        {
+          "size": "34",
+          "stock": 1,
+          "code": "7900493169600"
+        },
+        {
+          "size": "35",
+          "stock": 1,
+          "code": "7900493169617"
+        },
+        {
+          "size": "36",
+          "stock": 2,
+          "code": "7900493169624"
+        },
+        {
+          "size": "37",
+          "stock": 2,
+          "code": "7900493169648"
+        },
+        {
+          "size": "38",
+          "stock": 1,
+          "code": "7900493169662"
+        },
+        {
+          "size": "39",
+          "stock": 1,
+          "code": "7900493169679"
+        }
+      ],
+      "colors": "ROSA-DORADO",
+      "description": "PELICA/TIRA FLORENCA-ROSA DORADO-OURO",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796061089,
+      "updated_at": 1796061089
     }
   ]
 }
