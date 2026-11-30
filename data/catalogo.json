@@ -12061,6 +12061,58 @@
       "image": "",
       "created_at": 1796063648,
       "updated_at": 1796066692
+    },
+    {
+      "id": "dabaaf8c85ea",
+      "name": "ZANDALIA TACO ALTO",
+      "category": "SANDALIAS",
+      "gender": "Dama",
+      "brand": "Vizzano",
+      "sku": "",
+      "code": "",
+      "price": 200000,
+      "codes": [],
+      "stock": 8,
+      "sizes": [
+        {
+          "size": "34",
+          "stock": 1,
+          "code": "7900493169907"
+        },
+        {
+          "size": "35",
+          "stock": 1,
+          "code": "7900493169914"
+        },
+        {
+          "size": "36",
+          "stock": 2,
+          "code": "7900493169921"
+        },
+        {
+          "size": "37",
+          "stock": 2,
+          "code": "7900493169945"
+        },
+        {
+          "size": "38",
+          "stock": 1,
+          "code": "7900493169969"
+        },
+        {
+          "size": "39",
+          "stock": 1,
+          "code": "7900493169976"
+        }
+      ],
+      "colors": "ROSA ORO",
+      "description": "BHILLO ITALIA/TIRA FORENCA-ORO ROSA",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796068552,
+      "updated_at": 1796068552
     }
   ]
 }
