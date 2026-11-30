@@ -12113,6 +12113,58 @@
       "image": "",
       "created_at": 1796068552,
       "updated_at": 1796068552
+    },
+    {
+      "id": "66fa5454cf94",
+      "name": "ZANDALIA TACO FINO",
+      "category": "SANDALIAS",
+      "gender": "Dama",
+      "brand": "Vizzano",
+      "sku": "",
+      "code": "",
+      "price": 200000,
+      "codes": [],
+      "stock": 8,
+      "sizes": [
+        {
+          "size": "34",
+          "stock": 1,
+          "code": "7900493037695"
+        },
+        {
+          "size": "35",
+          "stock": 1,
+          "code": "7900493037701"
+        },
+        {
+          "size": "36",
+          "stock": 2,
+          "code": "7900493037718"
+        },
+        {
+          "size": "37",
+          "stock": 2,
+          "code": "7900493037732"
+        },
+        {
+          "size": "38",
+          "stock": 1,
+          "code": "7900493037756"
+        },
+        {
+          "size": "39",
+          "stock": 1,
+          "code": "7900493037763"
+        }
+      ],
+      "colors": "DORADO",
+      "description": "METALIZADO MILANO DORADO",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796069456,
+      "updated_at": 1796069456
     }
   ]
 }
