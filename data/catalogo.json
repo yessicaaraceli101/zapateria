@@ -11853,6 +11853,58 @@
       "image": "",
       "created_at": 1796061089,
       "updated_at": 1796061089
+    },
+    {
+      "id": "9b4a3ff910bb",
+      "name": "SANDALIA ALTO PUNTA FINO",
+      "category": "SANDALIAS",
+      "gender": "Dama",
+      "brand": "Vizzano",
+      "sku": "",
+      "code": "",
+      "price": 200000,
+      "codes": [],
+      "stock": 17,
+      "sizes": [
+        {
+          "size": "34",
+          "stock": 10,
+          "code": "7900493169501"
+        },
+        {
+          "size": "35",
+          "stock": 1,
+          "code": "7900493169518"
+        },
+        {
+          "size": "36",
+          "stock": 2,
+          "code": "7900493169525"
+        },
+        {
+          "size": "37",
+          "stock": 2,
+          "code": "7900493169549"
+        },
+        {
+          "size": "38",
+          "stock": 1,
+          "code": "7900493169563"
+        },
+        {
+          "size": "39",
+          "stock": 1,
+          "code": "7900493169570"
+        }
+      ],
+      "colors": "NEGRO",
+      "description": "PELICA/TIRA FLORENCA-NEGRO CRISTAL NIKEL",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796061443,
+      "updated_at": 1796061443
     }
   ]
 }
