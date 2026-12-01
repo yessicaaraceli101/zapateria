@@ -12217,6 +12217,52 @@
       "image": "",
       "created_at": 1796070503,
       "updated_at": 1796070503
+    },
+    {
+      "id": "e06a36ddaa07",
+      "name": "ZAPATO TACO FINO PUNTA FINA",
+      "category": "Zapatos",
+      "gender": "Dama",
+      "brand": "Vizzano",
+      "sku": "",
+      "code": "",
+      "price": 200000,
+      "codes": [],
+      "stock": 7900493467867,
+      "sizes": [
+        {
+          "size": "35",
+          "stock": 7900493467867
+        },
+        {
+          "size": "36",
+          "stock": 0
+        },
+        {
+          "size": "37",
+          "stock": 0
+        },
+        {
+          "size": "38",
+          "stock": 0
+        },
+        {
+          "size": "39",
+          "stock": 0
+        },
+        {
+          "size": "40",
+          "stock": 0
+        }
+      ],
+      "colors": "PLATA",
+      "description": "",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796126818,
+      "updated_at": 1796126818
     }
   ]
 }
