@@ -12228,41 +12228,47 @@
       "code": "",
       "price": 200000,
       "codes": [],
-      "stock": 7900493467867,
+      "stock": 8,
       "sizes": [
         {
+          "size": "34",
+          "stock": 1,
+          "code": "7900493467850"
+        },
+        {
           "size": "35",
-          "stock": 7900493467867
+          "stock": 1,
+          "code": "7900493467867"
         },
         {
           "size": "36",
-          "stock": 0
+          "stock": 2,
+          "code": "7900493467874"
         },
         {
           "size": "37",
-          "stock": 0
+          "stock": 2,
+          "code": "7900493467898"
         },
         {
           "size": "38",
-          "stock": 0
+          "stock": 1,
+          "code": "7900493467911"
         },
         {
           "size": "39",
-          "stock": 0
-        },
-        {
-          "size": "40",
-          "stock": 0
+          "stock": 1,
+          "code": "7900493467928"
         }
       ],
       "colors": "PLATA",
-      "description": "",
+      "description": "METALIZADO MILANO/TIRA XANGAI/PLATA BLANCO OFF CRISTAL",
       "installments": [],
       "visible": true,
       "iva": 10,
       "image": "",
       "created_at": 1796126818,
-      "updated_at": 1796126818
+      "updated_at": 1796126957
     }
   ]
 }
