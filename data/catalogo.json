@@ -12436,41 +12436,47 @@
       "code": "",
       "price": 150000,
       "codes": [],
-      "stock": 27900466099064,
+      "stock": 12,
       "sizes": [
         {
+          "size": "34",
+          "stock": 1,
+          "code": "7900466099057"
+        },
+        {
           "size": "35",
-          "stock": 27900466099064
+          "stock": 2,
+          "code": "7900466099064"
         },
         {
           "size": "36",
-          "stock": 0
+          "stock": 3,
+          "code": "7900466099071"
         },
         {
           "size": "37",
-          "stock": 0
+          "stock": 3,
+          "code": "7900466099095"
         },
         {
           "size": "38",
-          "stock": 0
+          "stock": 2,
+          "code": "7900466099118"
         },
         {
           "size": "39",
-          "stock": 0
-        },
-        {
-          "size": "40",
-          "stock": 0
+          "stock": 1,
+          "code": "7900466099125"
         }
       ],
       "colors": "NEGRO",
-      "description": "",
+      "description": "NATERE/ELAST NEGRO",
       "installments": [],
       "visible": true,
       "iva": 10,
       "image": "",
       "created_at": 1796129013,
-      "updated_at": 1796129013
+      "updated_at": 1796129135
     }
   ]
 }
