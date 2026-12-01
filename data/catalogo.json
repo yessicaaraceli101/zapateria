@@ -12321,6 +12321,58 @@
       "image": "",
       "created_at": 1796127377,
       "updated_at": 1796127377
+    },
+    {
+      "id": "b2b59bc2c549",
+      "name": "ZANDALIA",
+      "category": "SANDALIAS",
+      "gender": "Dama",
+      "brand": "Modare",
+      "sku": "",
+      "code": "",
+      "price": 150000,
+      "codes": [],
+      "stock": 12,
+      "sizes": [
+        {
+          "size": "34",
+          "stock": 1,
+          "code": "7900407818501"
+        },
+        {
+          "size": "35",
+          "stock": 2,
+          "code": "7900407818518"
+        },
+        {
+          "size": "36",
+          "stock": 3,
+          "code": "7900407818525"
+        },
+        {
+          "size": "37",
+          "stock": 3,
+          "code": "7900407818549"
+        },
+        {
+          "size": "38",
+          "stock": 2,
+          "code": "7900407818563"
+        },
+        {
+          "size": "39",
+          "stock": 1,
+          "code": "7900407818570"
+        }
+      ],
+      "colors": "AVELA BRONCE/CAMEL",
+      "description": "VENEZIA/ELASTIC-AVELA BRONCE CAMEL",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796128334,
+      "updated_at": 1796128334
     }
   ]
 }
