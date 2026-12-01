@@ -12425,6 +12425,52 @@
       "image": "",
       "created_at": 1796128793,
       "updated_at": 1796128793
+    },
+    {
+      "id": "8dccb2ac6ba2",
+      "name": "ZANDALIA",
+      "category": "SANDALIAS",
+      "gender": "Dama",
+      "brand": "Modare",
+      "sku": "",
+      "code": "",
+      "price": 150000,
+      "codes": [],
+      "stock": 27900466099064,
+      "sizes": [
+        {
+          "size": "35",
+          "stock": 27900466099064
+        },
+        {
+          "size": "36",
+          "stock": 0
+        },
+        {
+          "size": "37",
+          "stock": 0
+        },
+        {
+          "size": "38",
+          "stock": 0
+        },
+        {
+          "size": "39",
+          "stock": 0
+        },
+        {
+          "size": "40",
+          "stock": 0
+        }
+      ],
+      "colors": "NEGRO",
+      "description": "",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796129013,
+      "updated_at": 1796129013
     }
   ]
 }
