@@ -12373,6 +12373,58 @@
       "image": "",
       "created_at": 1796128334,
       "updated_at": 1796128334
+    },
+    {
+      "id": "1a1437a17539",
+      "name": "ZANDALIA",
+      "category": "SANDALIAS",
+      "gender": "Dama",
+      "brand": "Modare",
+      "sku": "",
+      "code": "",
+      "price": 150000,
+      "codes": [],
+      "stock": 12,
+      "sizes": [
+        {
+          "size": "34",
+          "stock": 1,
+          "code": "7900407849857"
+        },
+        {
+          "size": "35",
+          "stock": 2,
+          "code": "7900407849864"
+        },
+        {
+          "size": "36",
+          "stock": 3,
+          "code": "7900407849871"
+        },
+        {
+          "size": "37",
+          "stock": 3,
+          "code": "7900407849895"
+        },
+        {
+          "size": "38",
+          "stock": 2,
+          "code": "7900407849918"
+        },
+        {
+          "size": "39",
+          "stock": 1,
+          "code": "7900407849925"
+        }
+      ],
+      "colors": "DORADO BLANCO OFF",
+      "description": "VENEZIA /ELAST DORADO BLANCO OFF",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796128793,
+      "updated_at": 1796128793
     }
   ]
 }
