@@ -12488,11 +12488,17 @@
       "code": "",
       "price": 195000,
       "codes": [],
-      "stock": 7900466127837,
+      "stock": 9,
       "sizes": [
         {
+          "size": "34",
+          "stock": 1,
+          "code": "7900466127798"
+        },
+        {
           "size": "35",
-          "stock": 0
+          "stock": 2,
+          "code": "7900466127804"
         },
         {
           "size": "36",
@@ -12501,29 +12507,27 @@
         },
         {
           "size": "37",
-          "stock": 7900466127835
+          "stock": 1,
+          "code": "7900466127835"
         },
         {
           "size": "38",
-          "stock": 0
+          "stock": 2,
+          "code": "7900466127859"
         },
         {
           "size": "39",
-          "stock": 0
-        },
-        {
-          "size": "40",
-          "stock": 0
+          "stock": 1
         }
       ],
       "colors": "NEGRO",
-      "description": "",
+      "description": "MILANO BLANCO OFF/SOMBRA DORADO DORADO",
       "installments": [],
       "visible": true,
       "iva": 10,
       "image": "",
       "created_at": 1796297755,
-      "updated_at": 1796297755
+      "updated_at": 1796298006
     }
   ]
 }
