@@ -12528,6 +12528,58 @@
       "image": "",
       "created_at": 1796297755,
       "updated_at": 1796302641
+    },
+    {
+      "id": "c31bafa580ba",
+      "name": "ZANDALIA TACO ALTO",
+      "category": "SANDALIAS",
+      "gender": "Dama",
+      "brand": "Vizzano",
+      "sku": "",
+      "code": "",
+      "price": 195000,
+      "codes": [],
+      "stock": 8,
+      "sizes": [
+        {
+          "size": "34",
+          "stock": 1,
+          "code": "7900466144283"
+        },
+        {
+          "size": "35",
+          "stock": 1,
+          "code": "7900466144290"
+        },
+        {
+          "size": "36",
+          "stock": 2,
+          "code": "7900466144306"
+        },
+        {
+          "size": "37",
+          "stock": 2,
+          "code": "7900466144320"
+        },
+        {
+          "size": "38",
+          "stock": 1,
+          "code": "7900466144344"
+        },
+        {
+          "size": "39",
+          "stock": 1,
+          "code": "7900466144351"
+        }
+      ],
+      "colors": "NEGRO",
+      "description": "NEGRO DIAMANTE/NEGRO NEGRO",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796302927,
+      "updated_at": 1796302927
     }
   ]
 }
