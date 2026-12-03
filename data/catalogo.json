@@ -12520,14 +12520,14 @@
           "stock": 0
         }
       ],
-      "colors": "NEGRO",
+      "colors": "AMARILLO/BRILLO",
       "description": "MILANO BLANCO OFF/SOMBRA DORADO DORADO",
       "installments": [],
       "visible": true,
       "iva": 10,
       "image": "",
       "created_at": 1796297755,
-      "updated_at": 1796299418
+      "updated_at": 1796302641
     }
   ]
 }
