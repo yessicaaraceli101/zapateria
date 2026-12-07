@@ -12935,6 +12935,60 @@
       "image": "",
       "created_at": 1796646737,
       "updated_at": 1796646737
+    },
+    {
+      "id": "e3690a881c4d",
+      "name": "MEDIAS VARON",
+      "category": "MEDIAS",
+      "gender": "Niños",
+      "brand": "",
+      "sku": "",
+      "code": "",
+      "price": 10000,
+      "codes": [],
+      "stock": 6,
+      "sizes": [
+        {
+          "size": "27",
+          "stock": 6
+        },
+        {
+          "size": "28",
+          "stock": 0
+        },
+        {
+          "size": "29",
+          "stock": 0
+        },
+        {
+          "size": "30",
+          "stock": 0
+        },
+        {
+          "size": "31",
+          "stock": 0
+        },
+        {
+          "size": "32",
+          "stock": 0
+        },
+        {
+          "size": "33",
+          "stock": 0
+        },
+        {
+          "size": "34",
+          "stock": 0
+        }
+      ],
+      "colors": "VARIADOS",
+      "description": "",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796646801,
+      "updated_at": 1796646801
     }
   ]
 }
