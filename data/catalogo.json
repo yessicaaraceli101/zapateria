@@ -12592,11 +12592,11 @@
       "code": "",
       "price": 10000,
       "codes": [],
-      "stock": 7,
+      "stock": 5,
       "sizes": [
         {
           "size": "35",
-          "stock": 7
+          "stock": 5
         },
         {
           "size": "36",
@@ -12626,7 +12626,7 @@
       "iva": 10,
       "image": "",
       "created_at": 1796645102,
-      "updated_at": 1796645206
+      "updated_at": 1796663520
     },
     {
       "id": "5f41a6062e54",
