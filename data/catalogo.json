@@ -12827,6 +12827,60 @@
       "image": "",
       "created_at": 1796646493,
       "updated_at": 1796646493
+    },
+    {
+      "id": "68a5579ede7b",
+      "name": "MEDIAS NENA LARGO",
+      "category": "MEDIAS",
+      "gender": "Niños",
+      "brand": "",
+      "sku": "",
+      "code": "",
+      "price": 10000,
+      "codes": [],
+      "stock": 11,
+      "sizes": [
+        {
+          "size": "27",
+          "stock": 11
+        },
+        {
+          "size": "28",
+          "stock": 0
+        },
+        {
+          "size": "29",
+          "stock": 0
+        },
+        {
+          "size": "30",
+          "stock": 0
+        },
+        {
+          "size": "31",
+          "stock": 0
+        },
+        {
+          "size": "32",
+          "stock": 0
+        },
+        {
+          "size": "33",
+          "stock": 0
+        },
+        {
+          "size": "34",
+          "stock": 0
+        }
+      ],
+      "colors": "VARIADOS",
+      "description": "",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796646617,
+      "updated_at": 1796646617
     }
   ]
 }
