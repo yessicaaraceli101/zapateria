@@ -12581,6 +12581,52 @@
       "image": "",
       "created_at": 1796302927,
       "updated_at": 1796302927
+    },
+    {
+      "id": "2466cf6345aa",
+      "name": "MEDIA",
+      "category": "MEDIA",
+      "gender": "Dama",
+      "brand": "",
+      "sku": "",
+      "code": "",
+      "price": 10000,
+      "codes": [],
+      "stock": 8,
+      "sizes": [
+        {
+          "size": "35",
+          "stock": 8
+        },
+        {
+          "size": "36",
+          "stock": 0
+        },
+        {
+          "size": "37",
+          "stock": 0
+        },
+        {
+          "size": "38",
+          "stock": 0
+        },
+        {
+          "size": "39",
+          "stock": 0
+        },
+        {
+          "size": "40",
+          "stock": 0
+        }
+      ],
+      "colors": "VARIADOS",
+      "description": "MEDIAS",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796645102,
+      "updated_at": 1796645102
     }
   ]
 }
