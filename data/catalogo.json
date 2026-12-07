@@ -12677,6 +12677,56 @@
       "image": "",
       "created_at": 1796646170,
       "updated_at": 1796646170
+    },
+    {
+      "id": "b4d776e47b51",
+      "name": "MEDIAS HOMBRE",
+      "category": "MEDIAS ZOQUETE",
+      "gender": "Caballero",
+      "brand": "",
+      "sku": "",
+      "code": "",
+      "price": 15000,
+      "codes": [],
+      "stock": 2,
+      "sizes": [
+        {
+          "size": "38",
+          "stock": 2
+        },
+        {
+          "size": "39",
+          "stock": 0
+        },
+        {
+          "size": "40",
+          "stock": 0
+        },
+        {
+          "size": "41",
+          "stock": 0
+        },
+        {
+          "size": "42",
+          "stock": 0
+        },
+        {
+          "size": "43",
+          "stock": 0
+        },
+        {
+          "size": "44",
+          "stock": 0
+        }
+      ],
+      "colors": "VARIADOS",
+      "description": "MEDIAS",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796646305,
+      "updated_at": 1796646305
     }
   ]
 }
