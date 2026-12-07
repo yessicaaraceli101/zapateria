@@ -12627,6 +12627,56 @@
       "image": "",
       "created_at": 1796645102,
       "updated_at": 1796645206
+    },
+    {
+      "id": "5f41a6062e54",
+      "name": "MEDIAS HOMBRE",
+      "category": "MEDIAS",
+      "gender": "Caballero",
+      "brand": "",
+      "sku": "",
+      "code": "",
+      "price": 5000,
+      "codes": [],
+      "stock": 6,
+      "sizes": [
+        {
+          "size": "38",
+          "stock": 6
+        },
+        {
+          "size": "39",
+          "stock": 0
+        },
+        {
+          "size": "40",
+          "stock": 0
+        },
+        {
+          "size": "41",
+          "stock": 0
+        },
+        {
+          "size": "42",
+          "stock": 0
+        },
+        {
+          "size": "43",
+          "stock": 0
+        },
+        {
+          "size": "44",
+          "stock": 0
+        }
+      ],
+      "colors": "VARIADOS",
+      "description": "MEDIAS HOMBRE",
+      "installments": [],
+      "visible": true,
+      "iva": 10,
+      "image": "",
+      "created_at": 1796646170,
+      "updated_at": 1796646170
     }
   ]
 }
