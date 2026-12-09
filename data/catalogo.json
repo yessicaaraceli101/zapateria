@@ -12432,7 +12432,7 @@
       "name": "ZANDALIA",
       "category": "SANDALIAS",
       "gender": "Dama",
-      "brand": "Modare",
+      "brand": "",
       "sku": "",
       "code": "",
       "price": 150000,
@@ -12471,13 +12471,13 @@
         }
       ],
       "colors": "NEGRO",
-      "description": "NATERE/ELAST NEGRO",
+      "description": "NATURE/ELAST NEGRO",
       "installments": [],
       "visible": true,
       "iva": 10,
       "image": "",
       "created_at": 1796129013,
-      "updated_at": 1796675587
+      "updated_at": 1796823246
     },
     {
       "id": "c3c4ea19ad8d",
