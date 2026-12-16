@@ -2059,7 +2059,7 @@
       "code": "",
       "price": 50000,
       "codes": [],
-      "stock": 20,
+      "stock": 19,
       "sizes": [
         {
           "size": "35",
@@ -2083,7 +2083,7 @@
         },
         {
           "size": "40",
-          "stock": 20
+          "stock": 19
         }
       ],
       "colors": "VARIADOS",
@@ -2093,7 +2093,7 @@
       "iva": 10,
       "image": "",
       "created_at": 1793122206,
-      "updated_at": 1793888467
+      "updated_at": 1797420548
     },
     {
       "id": "a026860f6dc2",
