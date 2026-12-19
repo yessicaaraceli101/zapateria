@@ -7932,7 +7932,7 @@
       "code": "",
       "price": 125000,
       "codes": [],
-      "stock": 8,
+      "stock": 7,
       "sizes": [
         {
           "size": "27",
@@ -7959,7 +7959,7 @@
         },
         {
           "size": "32",
-          "stock": 1,
+          "stock": 0,
           "code": "7900245462645"
         },
         {
@@ -7989,7 +7989,7 @@
       "iva": 10,
       "image": "",
       "created_at": 1793293072,
-      "updated_at": 1797712017
+      "updated_at": 1797713052
     },
     {
       "id": "5fb78024bf23",
@@ -8139,7 +8139,7 @@
       "code": "",
       "price": 125000,
       "codes": [],
-      "stock": 8,
+      "stock": 7,
       "sizes": [
         {
           "size": "27",
@@ -8164,7 +8164,7 @@
         },
         {
           "size": "32",
-          "stock": 2,
+          "stock": 1,
           "code": "7900123201106"
         },
         {
@@ -8195,7 +8195,7 @@
       "iva": 10,
       "image": "",
       "created_at": 1793295215,
-      "updated_at": 1793295215
+      "updated_at": 1797713052
     },
     {
       "id": "a56ddacccf0e",
