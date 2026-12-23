@@ -10865,7 +10865,7 @@
       "code": "",
       "price": 180000,
       "codes": [],
-      "stock": 3,
+      "stock": 2,
       "sizes": [
         {
           "size": "38",
@@ -10873,7 +10873,7 @@
         },
         {
           "size": "39",
-          "stock": 1
+          "stock": 0
         },
         {
           "size": "40",
@@ -10903,7 +10903,7 @@
       "iva": 10,
       "image": "",
       "created_at": 1793364213,
-      "updated_at": 1793364213
+      "updated_at": 1798047591
     },
     {
       "id": "d4ea6b5e7925",
