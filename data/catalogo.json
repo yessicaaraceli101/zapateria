@@ -12737,11 +12737,11 @@
       "code": "",
       "price": 10000,
       "codes": [],
-      "stock": 5,
+      "stock": 4,
       "sizes": [
         {
           "size": "38",
-          "stock": 5
+          "stock": 4
         },
         {
           "size": "39",
@@ -12775,7 +12775,7 @@
       "iva": 10,
       "image": "",
       "created_at": 1796646413,
-      "updated_at": 1796646413
+      "updated_at": 1798131473
     },
     {
       "id": "93153c7beef5",
