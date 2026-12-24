@@ -6649,7 +6649,7 @@
       "code": "",
       "price": 55000,
       "codes": [],
-      "stock": 11,
+      "stock": 10,
       "sizes": [
         {
           "size": "33",
@@ -6682,8 +6682,7 @@
         },
         {
           "size": "39",
-          "stock": 1,
-          "code": "7900350001197"
+          "stock": 0
         }
       ],
       "colors": "NUDE/BLANCO",
@@ -6693,7 +6692,7 @@
       "iva": 10,
       "image": "",
       "created_at": 1793273091,
-      "updated_at": 1793273091
+      "updated_at": 1798137907
     },
     {
       "id": "ca2e8e08366b",
