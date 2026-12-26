@@ -11130,7 +11130,7 @@
       "brand": "Vizzano",
       "sku": "",
       "code": "",
-      "price": 110000,
+      "price": 100000,
       "codes": [],
       "stock": 4,
       "sizes": [
@@ -11170,7 +11170,7 @@
       "iva": 10,
       "image": "",
       "created_at": 1793811706,
-      "updated_at": 1794255584
+      "updated_at": 1798312040
     },
     {
       "id": "6af16b918a3f",
